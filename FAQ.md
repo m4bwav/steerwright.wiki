@@ -12,7 +12,7 @@ Partly. Without a ledger the project page uses git commits and log entries as a 
 
 ## Why is the forecast a range?
 
-It is a Monte Carlo run over past weekly throughput, so it gives 50, 85 and 95 % dates. One date would hide the uncertainty.
+It is a Monte Carlo run over the project's own past weeks, so it gives 50, 85 and 95 % dates. One date would hide the uncertainty. The output says how many weeks it drew from.
 
 ## Can other machines reach the pages?
 
@@ -21,6 +21,14 @@ No. They bind 127.0.0.1.
 ## How do I move the registry?
 
 Set `STEERWRIGHT_HOME` to another folder.
+
+## Why does my new project have no forecast?
+
+It needs 8 full days of history. Until it is 8 weeks old it is measured in single days, which gives wide ranges.
+
+## Can `tidy` delete my work?
+
+A plain `tidy` deletes nothing. `tidy --apply` is off until you allow it, and then removes only what is merged and clean, empty or stale. Uncommitted changes and unmerged commits are kept. See [Tidy](Tidy).
 
 ## Does the weekly review run on a schedule?
 

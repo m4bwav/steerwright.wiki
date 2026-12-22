@@ -1,10 +1,10 @@
 ## Layout
 
 - `skills/steerwright/SKILL.md`: the skill.
-- `skills/steerwright/scripts/sw.py`: the script, standard library only.
+- `skills/steerwright/scripts/sw.py`: the script, standard library only. `inbox.py` and `tidy.py` beside it hold those two commands.
 - `skills/steerwright/references/`: notes on project management history, terms, charts, rituals, creative and solo work, AI tools and books.
-- `tests/test_sw.py`: unit tests.
-- `evals/`: skill evals.
+- `tests/`: `test_sw.py`, `test_inbox.py`, `test_tidy.py`, and `test_known_answers.py`, which checks forecasts, ages and counts against cases with a known result.
+- `skills/steerwright/evals/`: skill evals.
 - `ai-docs/`: handoff, log and plans.
 
 ## Tests
@@ -13,7 +13,7 @@
 python -m unittest discover -s tests
 ```
 
-On 0.4.0 this runs 14 tests, all passing.
+On 0.13.1 this runs 87 tests, all passing.
 
 ## Rules
 

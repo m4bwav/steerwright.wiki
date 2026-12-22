@@ -5,7 +5,10 @@ Using it
 - [Getting started](Getting-Started)
 - [Install Python](Install-Python)
 - [Troubleshooting](Troubleshooting)
+- [Settings](Settings)
 - [Commands](Commands)
+- [Inbox](Inbox)
+- [Tidy](Tidy)
 - [FAQ](FAQ)
 
 The releases

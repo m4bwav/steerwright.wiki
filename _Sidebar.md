@@ -7,6 +7,7 @@ Using it
 - [Troubleshooting](Troubleshooting)
 - [Settings](Settings)
 - [Commands](Commands)
+- [Command list](Command-List)
 - [Inbox](Inbox)
 - [Tidy](Tidy)
 - [FAQ](FAQ)

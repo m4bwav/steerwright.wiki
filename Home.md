@@ -13,6 +13,7 @@ None of the three is required. Without them you add projects by hand and keep it
 - [Getting started](Getting-Started): install, first discovery, opening the pages.
 - [Settings](Settings): your name, your project folders and what cleanup may touch.
 - [Commands](Commands): every `sw.py` command and option.
+- [Command list](Command-List): every command of `sw.py` 0.13.2 with its options, from the tool's own help.
 - [Inbox](Inbox): one list of everything that waits on you.
 - [Tidy](Tidy): finding and removing leftover worktrees, branches and scratch folders.
 - [Troubleshooting](Troubleshooting)

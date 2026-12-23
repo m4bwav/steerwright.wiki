@@ -1,5 +1,7 @@
 | Version | Changes |
 |---|---|
+| 0.13.3 | The [inbox](Inbox) reads numbered lists too, and lists under "Waits on", "Waiting for" and "Open, needs". Before, it skipped them without a word. 2026-12-23. |
+| 0.13.2 | `sw.py --help` says what each of its 26 commands does. 2026-12-22. |
 | 0.13.1 | A git call that runs out of time leaves no lock behind. 2026-12-22. |
 | 0.13.0 | Forecasts read only full weeks of the project's own past and name their sample. The inbox counts only what is open, part-answered pages included. `tidy` rates fewer things safe and runs one at a time. `sw.py set`. Name, folders and ports moved to [Settings](Settings). Released together with 0.13.1. |
 | 0.12.1 | Activity dates come from the event files in `ai-docs/log/` too. 2026-11-28. |

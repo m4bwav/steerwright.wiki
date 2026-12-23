@@ -21,7 +21,7 @@ The same list is a page: "Waiting on you" in the tabs, or `/inbox`. It adds filt
 | `ask-unanswered` | askwright pages with a visible question that has no answer. A page with some answers is listed as "2 of 5 still open". |
 | `ask` | Answered askwright pages that no session has used yet. |
 | `grind` | Lines for you in grindwright's `WAITING.md`. |
-| `handoff` | Bullets under a `## Waiting on Sam` heading in a project's `ai-docs/HANDOFF.md`. |
+| `handoff` | Bullets and numbered lines under a `## Waiting on Sam` heading in a project's `ai-docs/HANDOFF.md`. Since 0.13.3 also under "Waits on Sam", "Waiting for Sam" and "Open, needs Sam". |
 | `backlog` | Open checkboxes tagged `#needs-sam` in the files of the `inbox_backlogs` folders. `#S`, `#M` or `#L` gives the size. |
 | `chain` | chainwright chains that are blocked. |
 | `evergreen` | One line when skills are due for a refresh. That is agent work and counts no minutes. |
